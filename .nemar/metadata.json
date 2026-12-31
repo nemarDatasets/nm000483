@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "VakilnaSEEG-fingerprint: sEEG seizure-onset and interictal segments of one polymicrogyria patient with electrode coordinates (Vakilna et al., 2025) (derivative)",
-  "description": "Derivative sEEG dataset from a single patient with bilateral perisylvian polymicrogyria and intractable focal seizures, comprising short seizure-onset and interictal segments in monopolar and bipolar montages. Channel locations for 228 depth-electrode contacts are included. The data come from a case study that applied time-frequency fingerprint analysis in source space to localize the epileptogenic zone, after which the patient was treated with MR-guided laser interstitial thermal therapy and became seizure-free.",
-  "methods_description": "Clinical stereo-EEG was recorded with a Nihon Kohden EEG-1200A at 2000 Hz. The authors imported it into Brainstorm, notch-filtered the 180-900 Hz harmonics, and resampled to 1000 Hz. The segments were repackaged as BrainVision float32 in microvolts, with Brainstorm events converted to events.tsv and channel locations (SCS) to electrodes.tsv.",
+  "description": "Derivative sEEG dataset from one patient with bilateral perisylvian polymicrogyria, containing short sensor-space segments of seizure onset and interictal spikes with electrode coordinates. Data were taken from the Brainstorm database of a case study applying seizure fingerprint analysis in SEEG source-space to localize the epileptogenic zone. Segments are provided in monopolar and bipolar montages as BrainVision files with events and electrode locations.",
+  "methods_description": "Clinical stereo-EEG was recorded on a Nihon Kohden EEG-1200A at 2000 Hz. The authors imported the data into Brainstorm, notch-filtered the 180-900 Hz harmonics and resampled to 1000 Hz. The data were repackaged as BrainVision float32 in microvolts, with Brainstorm events converted to events.tsv and contact locations (SCS) to electrodes.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -99,10 +99,15 @@
       "term": "SEEG"
     },
     {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
       "term": "epileptogenic zone"
     },
     {
-      "term": "polymicrogyria"
+      "term": "Polymicrogyria"
     },
     {
       "term": "seizure onset"
@@ -111,10 +116,10 @@
       "term": "source localization"
     },
     {
-      "term": "Brainstorm"
+      "term": "time-frequency decomposition"
     },
     {
-      "term": "Epilepsy"
+      "term": "Brainstorm"
     }
   ],
   "related_identifiers": [
@@ -126,7 +131,7 @@
     {
       "identifier": "10.1002/acn3.70115",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000483",
@@ -156,8 +161,7 @@
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "5687ad2c780bd5cd55cc3b1938224b5756e78cfa8bd790deaac5a175da4be62c"
+  "source_hash": "eb509e0ba4d546e8d4fe915c9fb443032d3990cb1d5d0e8ad63df2842beae011"
 }
